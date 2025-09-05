@@ -1,5 +1,6 @@
 Painting competitions always go wrong with Frenchzebutt!
-
+# Principle of the game
+Paint fast to beat Frenchzebutt!
 # Game
 A pixel game done for the 1st of April 2023.
 
